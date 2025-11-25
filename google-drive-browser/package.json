@@ -1,0 +1,12 @@
+{
+  "name": "google-drive-browser",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "googleapis": "^126.0.1",
+    "dotenv": "^16.3.1"
+  }
+}
